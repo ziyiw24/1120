@@ -31,7 +31,7 @@ print("=" * 60)
 print("\n【Task 1】数据读取与检查...")
 
 # 读取Excel文件
-excel_file = "植物源酚醛类LNP.xlsx"
+excel_file = "../data/植物源酚醛类LNP.xlsx"
 df = pd.read_excel(excel_file)
 
 print(f"\n数据形状: {df.shape}")
@@ -75,8 +75,8 @@ plt.xticks(rotation=0)
 plt.grid(axis='y', alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('task1_label_distribution.png', dpi=300, bbox_inches='tight')
-print("\n✓ 数据分布图已保存: task1_label_distribution.png")
+plt.savefig('../results/baseline/task1_label_distribution.png', dpi=300, bbox_inches='tight')
+print("\n✓ 数据分布图已保存: ../results/baseline/task1_label_distribution.png")
 plt.close()
 
 # ============================================================================
@@ -178,9 +178,9 @@ print(f"  - 均值: {X.mean():.4f}")
 print(f"  - 标准差: {X.std():.4f}")
 
 # 保存特征矩阵
-np.save('X_features.npy', X)
-np.save('y_labels.npy', y)
-print("\n✓ 特征矩阵已保存: X_features.npy, y_labels.npy")
+np.save('../results/baseline/X_features.npy', X)
+np.save('../results/baseline/y_labels.npy', y)
+print("\n✓ 特征矩阵已保存: ../results/baseline/X_features.npy, ../results/baseline/y_labels.npy")
 
 # ============================================================================
 # Task 3: 训练二分类模型（LightGBM + 5-Fold CV）
@@ -316,8 +316,8 @@ plt.grid(axis='y', alpha=0.3)
 plt.ylim([0, 1])
 
 plt.tight_layout()
-plt.savefig('task3_model_results.png', dpi=300, bbox_inches='tight')
-print("\n✓ 模型结果图已保存: task3_model_results.png")
+plt.savefig('../results/baseline/task3_model_results.png', dpi=300, bbox_inches='tight')
+print("\n✓ 模型结果图已保存: ../results/baseline/task3_model_results.png")
 plt.close()
 
 # 保存最佳模型（使用所有数据训练）
@@ -387,23 +387,23 @@ plt.title('Top 20 特征的SHAP值分布', fontsize=14, fontweight='bold')
 plt.axvline(x=0, color='black', linestyle='--', linewidth=0.5)
 plt.grid(axis='x', alpha=0.3)
 plt.tight_layout()
-plt.savefig('task4_shap_analysis.png', dpi=300, bbox_inches='tight')
-print("✓ SHAP分析图已保存: task4_shap_analysis.png")
+plt.savefig('../results/baseline/task4_shap_analysis.png', dpi=300, bbox_inches='tight')
+print("✓ SHAP分析图已保存: ../results/baseline/task4_shap_analysis.png")
 plt.close()
 
 # 额外生成一个SHAP summary plot（如果SHAP版本支持）
 try:
     plt.figure(figsize=(12, 8))
     shap.summary_plot(shap_values, X_sample, show=False, max_display=20, plot_size=(12, 8))
-    plt.savefig('task4_shap_summary.png', dpi=300, bbox_inches='tight')
+    plt.savefig('../results/baseline/task4_shap_summary.png', dpi=300, bbox_inches='tight')
     plt.close()
-    print("✓ SHAP summary plot已保存: task4_shap_summary.png")
+    print("✓ SHAP summary plot已保存: ../results/baseline/task4_shap_summary.png")
 except Exception as e:
     print(f"  注意: SHAP summary plot生成失败（不影响主要结果）: {e}")
 
 # 保存SHAP值
-np.save('shap_values.npy', shap_values)
-print("✓ SHAP值已保存: shap_values.npy")
+np.save('../results/baseline/shap_values.npy', shap_values)
+print("✓ SHAP值已保存: ../results/baseline/shap_values.npy")
 
 # ============================================================================
 # 总结报告
@@ -424,12 +424,12 @@ print(f"\n3. 结论:")
 print(f"   {conclusion}")
 
 print(f"\n4. 输出文件:")
-print(f"   - task1_label_distribution.png: 数据分布图")
-print(f"   - X_features.npy: 特征矩阵")
-print(f"   - y_labels.npy: 标签")
-print(f"   - task3_model_results.png: 模型结果（ROC曲线、混淆矩阵等）")
-print(f"   - task4_shap_analysis.png: SHAP特征重要性分析")
-print(f"   - shap_values.npy: SHAP值")
+print(f"   - ../results/baseline/task1_label_distribution.png: 数据分布图")
+print(f"   - ../results/baseline/X_features.npy: 特征矩阵")
+print(f"   - ../results/baseline/y_labels.npy: 标签")
+print(f"   - ../results/baseline/task3_model_results.png: 模型结果（ROC曲线、混淆矩阵等）")
+print(f"   - ../results/baseline/task4_shap_analysis.png: SHAP特征重要性分析")
+print(f"   - ../results/baseline/shap_values.npy: SHAP值")
 
 print("\n" + "=" * 60)
 print("阶段1完成！")
