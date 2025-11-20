@@ -1,0 +1,15 @@
+{
+  "model_name": "seyonec/ChemBERTa-zinc-base-v1",
+  "pooling_strategy": "cls",
+  "embedding_shape": [
+    48,
+    768
+  ],
+  "best_model": "RandomForest",
+  "auc_mean": 0.46893333333333337,
+  "auc_std": 0.15399125516296913,
+  "acc_mean": 0.5173333333333333,
+  "acc_std": 0.1436071458726167,
+  "cv_method": "RepeatedStratifiedKFold (5×5)",
+  "n_folds": 25
+}

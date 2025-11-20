@@ -1,0 +1,49 @@
+{
+  "method": "PCA_90%_RandomForest",
+  "description": "PCA_90%_RandomForest",
+  "mean_auc": 0.5406666666666666,
+  "std_auc": 0.16811586612941815,
+  "mean_acc": 0.5395555555555556,
+  "std_acc": 0.12582880786564296,
+  "cv_method": "RepeatedStratifiedKFold (5×5)",
+  "threshold_met": false,
+  "threshold": 0.7,
+  "all_methods": {
+    "D-MPNN_RandomForest_RepeatedKFold": {
+      "mean_auc": 0.5224,
+      "std_auc": 0.18985203595314842,
+      "mean_acc": 0.5235555555555557,
+      "std_acc": 0.15805359303604882
+    },
+    "Extreme_Binary_Label2_0vs2": {
+      "mean_auc": 0.33399999999999996,
+      "std_auc": 0.20098258631035676,
+      "mean_acc": 0.6466666666666667,
+      "std_acc": 0.1359738536958076
+    },
+    "StandardScaler_LogisticRegression": {
+      "mean_auc": 0.5114,
+      "std_auc": 0.2005778762586852,
+      "mean_acc": 0.532888888888889,
+      "std_acc": 0.16191691208688822
+    },
+    "StandardScaler_SVM_RBF": {
+      "mean_auc": 0.4974,
+      "std_auc": 0.1914593545493258,
+      "mean_acc": 0.42088888888888887,
+      "std_acc": 0.15613605969090696
+    },
+    "PCA_90%_RandomForest": {
+      "mean_auc": 0.5406666666666666,
+      "std_auc": 0.16811586612941815,
+      "mean_acc": 0.5395555555555556,
+      "std_acc": 0.12582880786564296
+    },
+    "PCA_95%_RandomForest": {
+      "mean_auc": 0.5398333333333333,
+      "std_auc": 0.1682636819597939,
+      "mean_acc": 0.5395555555555556,
+      "std_acc": 0.12582880786564296
+    }
+  }
+}

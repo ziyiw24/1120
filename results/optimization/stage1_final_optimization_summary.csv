@@ -1,0 +1,7 @@
+﻿method,description,mean_auc,std_auc,mean_acc,std_acc,cv_method
+PCA_90%_RandomForest,PCA_90%_RandomForest,0.5406666666666666,0.16811586612941815,0.5395555555555556,0.12582880786564296,RepeatedStratifiedKFold (5×5)
+PCA_95%_RandomForest,PCA_95%_RandomForest,0.5398333333333333,0.1682636819597939,0.5395555555555556,0.12582880786564296,RepeatedStratifiedKFold (5×5)
+D-MPNN_RandomForest_RepeatedKFold,D-MPNN Embedding + RandomForest (RepeatedStratifiedKFold 5×5),0.5224,0.18985203595314842,0.5235555555555557,0.15805359303604882,RepeatedStratifiedKFold (5×5)
+StandardScaler_LogisticRegression,StandardScaler_LogisticRegression,0.5114,0.2005778762586852,0.532888888888889,0.16191691208688822,RepeatedStratifiedKFold (5×5)
+StandardScaler_SVM_RBF,StandardScaler_SVM_RBF,0.4974,0.1914593545493258,0.42088888888888887,0.15613605969090696,RepeatedStratifiedKFold (5×5)
+Extreme_Binary_Label2_0vs2,Extreme Binary (Label_2: 0 vs 2) + RandomForest,0.33399999999999996,0.20098258631035676,0.6466666666666667,0.1359738536958076,RepeatedStratifiedKFold (5×5)

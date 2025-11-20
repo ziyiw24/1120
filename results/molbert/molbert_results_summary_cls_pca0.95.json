@@ -1,0 +1,41 @@
+{
+  "model_name": "seyonec/ChemBERTa-zinc-base-v1",
+  "pooling_strategy": "cls",
+  "use_pca": true,
+  "pca_variance": 0.95,
+  "embedding_shape": [
+    48,
+    768
+  ],
+  "feature_shape_after_pca": [
+    48,
+    17
+  ],
+  "best_model": "LogReg",
+  "auc_mean": 0.4882666666666667,
+  "auc_std": 0.13478170004368792,
+  "acc_mean": 0.4951111111111111,
+  "acc_std": 0.11905305384419852,
+  "cv_method": "RepeatedStratifiedKFold (5×5)",
+  "n_folds": 25,
+  "all_models": {
+    "LightGBM": {
+      "auc_mean": 0.4664666666666667,
+      "auc_std": 0.15870960203395942,
+      "acc_mean": 0.4946666666666667,
+      "acc_std": 0.14528371562116435
+    },
+    "RandomForest": {
+      "auc_mean": 0.46893333333333337,
+      "auc_std": 0.15399125516296913,
+      "acc_mean": 0.5173333333333333,
+      "acc_std": 0.1436071458726167
+    },
+    "LogReg": {
+      "auc_mean": 0.4882666666666667,
+      "auc_std": 0.13478170004368792,
+      "acc_mean": 0.4951111111111111,
+      "acc_std": 0.11905305384419852
+    }
+  }
+}
